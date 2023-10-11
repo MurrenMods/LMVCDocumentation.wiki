@@ -1,5 +1,5 @@
 ﻿# Lightmaps and Vertex Colors in GIMI
-#### By Murren, assisted by Festivity and HumR.
+***By Murren, assisted by Festivity, LeoTorrez and HumR.***<br>
 Note: Colors will be talked about in linear values (from 0 to 1).<br>
 In 8-bit values, this goes from 0 to 255.<br>
 ``8-bit color = 255 * linear color``<br>
